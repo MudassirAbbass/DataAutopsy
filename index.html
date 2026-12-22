@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>DataAutopsy · Classification diagnostics</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 29V7M4 29h28M9 22l6-9 6 6 8-13M23 6h6v6"/></svg><b>DataAutopsy</b><small>Classification diagnostics</small><span class="grow"></span>
+<button class="quiet" id="history" >History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><h1>Find where predictions fail.</h1><p>Compare two evaluation windows, inspect feature shifts and isolate costly mistakes.</p>
+<details open id="source"><summary>Evaluation data</summary><section><div class="line"><label class="grow">CSV with actual, predicted, period and features<input type="file" id="file"></label><label>Minimum slice size<input type="number" id="min" value="2"></label><button id="analyze">Analyze</button><button class="quiet" id="example">Example</button></div><textarea aria-label="Evaluation rows" id="csv"></textarea></section></details><div id="output"></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; DataAutopsy &nbsp; · &nbsp; Up to 60 results saved on this device. Manage them in History.</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
